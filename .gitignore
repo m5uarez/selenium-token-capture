@@ -1,0 +1,24 @@
+# Configuracion con credenciales (usar config.properties.example como plantilla)
+config.properties
+
+# Token generado (por si token.ruta apunta dentro del proyecto)
+token.txt
+
+# Salida de Maven (incluye copias de config.properties y el .jar)
+target/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log

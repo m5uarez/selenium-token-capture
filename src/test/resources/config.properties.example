@@ -1,0 +1,7 @@
+# Copiar este archivo como config.properties y completar los valores reales
+keycloak.url=https://keycloak.ejemplo.com/realms/MiRealm/protocol/openid-connect/auth?client_id=mi-cliente&redirect_uri=https%3A%2F%2Fapp.ejemplo.com%2F&response_mode=fragment&response_type=code&scope=openid
+usuario=mi_usuario
+password=mi_password
+token.ruta=D:/Tokens
+token.archivo=token.txt
+headless=false
